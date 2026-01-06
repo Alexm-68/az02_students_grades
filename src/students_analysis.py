@@ -32,3 +32,7 @@ iqr_math = Q3_math - Q1_math
 print("\nКвартиль Q1 по математике:", Q1_math)
 print("Квартиль Q3 по математике:", Q3_math)
 print("IQR по математике:", iqr_math)
+
+std_scores = df[subjects].std()
+print("\nСтандартное отклонение по каждому предмету:")
+print(std_scores)
