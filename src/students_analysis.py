@@ -11,3 +11,6 @@ data = {
 }
 
 df = pd.DataFrame(data)
+
+print("Первые строки таблицы:")
+print(df.head())
