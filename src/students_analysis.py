@@ -20,3 +20,7 @@ subjects = ['Математика', 'Русский', 'Информатика', 
 mean_scores = df[subjects].mean()
 print("\nСредняя оценка по каждому предмету:")
 print(mean_scores)
+
+median_scores = df[subjects].median()
+print("\nМедианная оценка по каждому предмету:")
+print(median_scores)
