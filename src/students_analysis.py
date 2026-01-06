@@ -14,3 +14,9 @@ df = pd.DataFrame(data)
 
 print("Первые строки таблицы:")
 print(df.head())
+
+subjects = ['Математика', 'Русский', 'Информатика', 'История', 'Английский']
+
+mean_scores = df[subjects].mean()
+print("\nСредняя оценка по каждому предмету:")
+print(mean_scores)
