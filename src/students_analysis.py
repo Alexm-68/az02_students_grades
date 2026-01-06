@@ -24,3 +24,11 @@ print(mean_scores)
 median_scores = df[subjects].median()
 print("\nМедианная оценка по каждому предмету:")
 print(median_scores)
+
+Q1_math = df['Математика'].quantile(0.25)
+Q3_math = df['Математика'].quantile(0.75)
+iqr_math = Q3_math - Q1_math
+
+print("\nКвартиль Q1 по математике:", Q1_math)
+print("Квартиль Q3 по математике:", Q3_math)
+print("IQR по математике:", iqr_math)
